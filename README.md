@@ -52,78 +52,78 @@ The global telecom BSS/OSS core software market is valued at approximately **$28
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Unified OSS Network Operations Center (NOC) dashboards visualizing SNMP, streaming telemetry (gNMI), and SLA metrics.
 
-- **[Odoo (Telecom CRM, Subscriptions & Field Service)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Telecom CRM, Subscriptions & Field Service)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP adaptable as a lightweight BSS layer covering CRM, subscription billing, SIM/CPE hardware inventory, and field technician dispatch.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Ultra-fast columnar database for storage and real-time analytical querying of billions of telecom CDRs, NetFlow, and network telemetry logs.
 
-- **[Frappe / ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[Frappe / ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Open-source ERP framework suitable for building custom telecom subscriber portals, asset/CPE tracking, support ticketing, and recurring invoicing workflows.
 
-- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Leading open-source IP Address Management (IPAM) and Data Center Infrastructure Management (DCIM) platform serving as the physical and logical network inventory source of truth.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing engine capable of ingesting high-volume telecom usage events for real-time aggregation and invoicing.
 
-- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub_Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
   Enterprise open-source monitoring solution widely deployed in telecom OSS environments for real-time SNMP, IPMI, synthetic probing, and SLA alerting.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   High-throughput dataflow engine for Call Detail Record (CDR) mediation, enrichment, deduplication, and multi-system BSS/OSS routing.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform with plugin architecture supporting usage-based metering, tiered pricing, and telecom invoicing workflows.
 
-- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
+- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub_Stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
   Auto-discovering open-source PHP/MySQL/SNMP network monitoring system supporting thousands of carrier routers, switches, optical gear, and BGP/OSPF telemetry.
 
-- **[Camunda Platform (Zeebe)](https://github.com/camunda/camunda)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Camunda Platform (Zeebe)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   BPMN-driven workflow engine for telecom order decomposition, service fulfillment orchestration, and exception handling.
 
-- **[Kamailio](https://github.com/kamailio/kamailio)** [![GitHub stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
+- **[Kamailio](https://github.com/kamailio/kamailio)** [![GitHub_Stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
   High-performance open-source SIP server capable of handling thousands of call setups per second with built-in accounting, CDR generation, and CGRateS integration.
 
-- **[Open5GS](https://github.com/open5gs/open5gs)** [![GitHub stars](https://img.shields.io/github/stars/open5gs/open5gs?style=social&color=white)](https://github.com/open5gs/open5gs/stargazers)  
+- **[Open5GS](https://github.com/open5gs/open5gs)** [![GitHub_Stars](https://img.shields.io/github/stars/open5gs/open5gs?style=social&color=white)](https://github.com/open5gs/open5gs/stargazers)  
   Leading open-source C-based implementation of 5G Core (5GC) and 4G EPC featuring DIAMETER and Service-Based Interfaces (SBI) for BSS policy and charging integration.
 
-- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers)  
+- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers)  
   World's most widely deployed open-source RADIUS server providing AAA (Authentication, Authorization, Accounting) and session usage metering for ISPs and mobile networks.
 
-- **[free5GC](https://github.com/free5gc/free5gc)** [![GitHub stars](https://img.shields.io/github/stars/free5gc/free5gc?style=social&color=white)](https://github.com/free5gc/free5gc/stargazers)  
+- **[free5GC](https://github.com/free5gc/free5gc)** [![GitHub_Stars](https://img.shields.io/github/stars/free5gc/free5gc?style=social&color=white)](https://github.com/free5gc/free5gc/stargazers)  
   3GPP-compliant open-source 5G Core network written in Go, supporting CHF (Charging Function) and PCF integration for 5G monetization.
 
-- **[Magma](https://github.com/magma/magma)** [![GitHub stars](https://img.shields.io/github/stars/magma/magma?style=social&color=white)](https://github.com/magma/magma/stargazers)  
+- **[Magma](https://github.com/magma/magma)** [![GitHub_Stars](https://img.shields.io/github/stars/magma/magma?style=social&color=white)](https://github.com/magma/magma/stargazers)  
   Linux Foundation open-source converged wireless core platform with built-in orchestrator, subscriber management, and policy/charging gateways.
 
-- **[OpenNMS](https://github.com/OpenNMS/opennms)** [![GitHub stars](https://img.shields.io/github/stars/OpenNMS/opennms?style=social&color=white)](https://github.com/OpenNMS/opennms/stargazers)  
+- **[OpenNMS](https://github.com/OpenNMS/opennms)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenNMS/opennms?style=social&color=white)](https://github.com/OpenNMS/opennms/stargazers)  
   Carrier-grade open-source network management, fault correlation, and performance monitoring platform built for large-scale telecom and ISP infrastructures.
 
-- **[Netdisco](https://github.com/netdisco/netdisco)** [![GitHub stars](https://img.shields.io/github/stars/netdisco/netdisco?style=social&color=white)](https://github.com/netdisco/netdisco/stargazers)  
+- **[Netdisco](https://github.com/netdisco/netdisco)** [![GitHub_Stars](https://img.shields.io/github/stars/netdisco/netdisco?style=social&color=white)](https://github.com/netdisco/netdisco/stargazers)  
   Web-based network management tool for automated L2/L3 topology discovery, MAC/IP tracking, and switch port inventory in ISP/carrier networks.
 
-- **[CGRateS](https://github.com/cgrates/cgrates)** [![GitHub stars](https://img.shields.io/github/stars/cgrates/cgrates?style=social&color=white)](https://github.com/cgrates/cgrates/stargazers)  
+- **[CGRateS](https://github.com/cgrates/cgrates)** [![GitHub_Stars](https://img.shields.io/github/stars/cgrates/cgrates?style=social&color=white)](https://github.com/cgrates/cgrates/stargazers)  
   High-performance, enterprise-grade open-source real-time charging system and rating engine built for telecom operators, MVNOs, and VoIP carriers.
 
-- **[Nephio](https://github.com/nephio-project/nephio)** [![GitHub stars](https://img.shields.io/github/stars/nephio-project/nephio?style=social&color=white)](https://github.com/nephio-project/nephio/stargazers)  
+- **[Nephio](https://github.com/nephio-project/nephio)** [![GitHub_Stars](https://img.shields.io/github/stars/nephio-project/nephio?style=social&color=white)](https://github.com/nephio-project/nephio/stargazers)  
   Linux Foundation Kubernetes-based intent-driven automation platform for deploying and managing multi-vendor cloud-native telecom network functions and edge infrastructure.
 
-- **[ASTPP](https://github.com/iNextrix/ASTPP)** [![GitHub stars](https://img.shields.io/github/stars/iNextrix/ASTPP?style=social&color=white)](https://github.com/iNextrix/ASTPP/stargazers)  
+- **[ASTPP](https://github.com/iNextrix/ASTPP)** [![GitHub_Stars](https://img.shields.io/github/stars/iNextrix/ASTPP?style=social&color=white)](https://github.com/iNextrix/ASTPP/stargazers)  
   Open-source VoIP BSS/billing platform built on FreeSWITCH featuring prepaid/postpaid billing, Least Cost Routing (LCR), DID management, and reseller portals.
 
-- **[NOC Project](https://github.com/nocproject/noc)** [![GitHub stars](https://img.shields.io/github/stars/nocproject/noc?style=social&color=white)](https://github.com/nocproject/noc/stargazers)  
+- **[NOC Project](https://github.com/nocproject/noc)** [![GitHub_Stars](https://img.shields.io/github/stars/nocproject/noc?style=social&color=white)](https://github.com/nocproject/noc/stargazers)  
   Scalable open-source OSS platform for telecom operators combining fault management, network inventory, configuration backup, and IPAM.
 
-- **[SigScale OCS](https://github.com/sigscale/ocs)** [![GitHub stars](https://img.shields.io/github/stars/sigscale/ocs?style=social&color=white)](https://github.com/sigscale/ocs/stargazers)  
+- **[SigScale OCS](https://github.com/sigscale/ocs)** [![GitHub_Stars](https://img.shields.io/github/stars/sigscale/ocs?style=social&color=white)](https://github.com/sigscale/ocs/stargazers)  
   3GPP-compliant open-source Online Charging System (OCS) written in Erlang/OTP supporting DIAMETER, RADIUS, and TM Forum Open APIs for mobile operators.
 
-- **[RADIUSdesk](https://github.com/RADIUSdesk/rdcore)** [![GitHub stars](https://img.shields.io/github/stars/RADIUSdesk/rdcore?style=social&color=white)](https://github.com/RADIUSdesk/rdcore/stargazers)  
+- **[RADIUSdesk](https://github.com/RADIUSdesk/rdcore)** [![GitHub_Stars](https://img.shields.io/github/stars/RADIUSdesk/rdcore?style=social&color=white)](https://github.com/RADIUSdesk/rdcore/stargazers)  
   Open-source ISP/WISP hotspot and subscriber management with voucher billing, bandwidth quotas, and FreeRADIUS integration.
 
 ### Additional Ecosystem & Standards Projects (Non-GitHub / Umbrella)
