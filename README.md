@@ -126,6 +126,9 @@ Sorted by GitHub Stars_Count (descending):
 - **[RADIUSdesk](https://github.com/RADIUSdesk/rdcore)** [![GitHub_Stars](https://img.shields.io/github/stars/RADIUSdesk/rdcore?style=social&color=white)](https://github.com/RADIUSdesk/rdcore/stargazers)  
   Open-source ISP/WISP hotspot and subscriber management with voucher billing, bandwidth quotas, and FreeRADIUS integration.
 
+- **[telecom-bss-oss-autopilot](https://github.com/qadir0108/telecom-bss-oss-autopilot)** [![GitHub_Stars](https://img.shields.io/github/stars/qadir0108/telecom-bss-oss-autopilot?style=social&color=white)](https://github.com/qadir0108/telecom-bss-oss-autopilot/stargazers)  
+  Seven n8n workflows with Claude for telecom order-to-activation and revenue assurance, with human approval gates, TM Forum Open API shapes and an Oracle database. Open-source (MIT).
+
 ### Additional Ecosystem & Standards Projects (Non-GitHub / Umbrella)
 
 - **[ONAP (Open Network Automation Platform)](https://www.onap.org/)** — Linux Foundation comprehensive open-source OSS platform for real-time, policy-driven orchestration and automation of physical and virtual network functions (PNF/VNF/CNF).
